@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quatidian AI | Agents Platform</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo-wrap" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <div class="logo-box">
+                    <img src="cropped_circle_image.png" alt="Quatidian AI Logo" id="navLogoImg">
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title font-mono">Quatidian AI</span>
+                    <span class="logo-subtitle font-mono">Agents</span>
+                </div>
+            </div>
+
+            <div class="nav-links font-mono">
+                <a href="#vision">Platform Vision</a>
+                <a href="#agents">Our Agents</a>
+                <a href="#about">Meet The Builder</a>
+                <a href="https://medium.com/@dsah6364" target="_blank" rel="noopener noreferrer">Blog</a>
+                <div class="nav-divider"></div>
+                
+                <button class="pill-toggle theme-toggle" aria-label="Toggle Theme">
+                    <div class="pill-thumb">
+                        <svg class="sun-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                        <svg class="moon-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    </div>
+                </button>
+            </div>
+
+            <div class="mobile-menu-btn">
+                <button class="pill-toggle theme-toggle" aria-label="Toggle Theme">
+                    <div class="pill-thumb">
+                        <svg class="sun-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                        <svg class="moon-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    </div>
+                </button>
+                
+                <div class="nav-divider" style="margin: 0 16px;"></div>
+                
+                <button class="icon-btn" id="mobileMenuBtn" style="padding: 4px;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu font-mono" id="mobileMenu">
+            <a href="#vision" class="mobile-link">Platform Vision</a>
+            <a href="#agents" class="mobile-link">Our Agents</a>
+            <a href="#about" class="mobile-link">Founder</a>
+            <a href="https://medium.com/@dsah6364" target="_blank" rel="noopener noreferrer" class="mobile-link">Blog</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <section class="hero reveal">
+            <div class="hero-text">
+                <h1 class="hero-title-container">
+                    <span class="invisible-placeholder">Building Systems.<br>Automating Intelligence.</span>
+                    <span class="typing-layer">
+                        <span id="hero-line1"></span><span class="cursor" id="cursor1"></span><br>
+                        <span id="hero-line2" class="gradient-text"></span><span class="cursor hidden blue" id="cursor2"></span>
+                    </span>
+                </h1>
+                <p class="hero-desc">
+                   Quatidian AI is a centralized hub for autonomous agents designed to automate your daily repetitive tasks. Developed by Durganand Sah, he is building AI automation workflows that remove digital friction, allowing you to focus on what matters while AI automation handles the routine work.
+                </p>
+                <button class="btn-primary" onclick="document.getElementById('agents').scrollIntoView({behavior: 'smooth'})">
+                    View Our Agents
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+            </div>
+
+            <div class="tilt-wrapper">
+                <div class="tilt-card terminal">
+                    <div class="terminal-header">
+                        <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+                        <span class="terminal-title font-mono">me@dnsah: ~</span>
+                    </div>
+                    <div class="terminal-body font-mono">
+                        <div>
+                            <span class="term-arrow">→</span> <span class="term-prompt">~</span> 
+                            <span id="term-l1"></span><span class="cursor" id="term-c1" style="animation:none;">_</span>
+                        </div>
+                        <div id="term-row2" style="display:none; opacity:0.9;">
+                            <span class="term-user">me@dnsah:</span> <span id="term-l2"></span><span class="cursor" id="term-c2" style="animation:none;">_</span>
+                        </div>
+                        <div id="term-row3" style="display:none; opacity:0.9;">
+                            <span class="term-user">me@dnsah:</span> <span id="term-l3"></span><span class="cursor" id="term-c3" style="animation:none;">_</span>
+                        </div>
+                        <div id="term-row4" style="display:none; opacity:0.9;">
+                            <span class="term-user">me@dnsah:</span> <span id="term-l4"></span><span class="cursor" id="term-c4" style="animation:none;">_</span>
+                        </div>
+                        <div id="term-row5" style="display:none; opacity:0.9; color: #22c55e;">
+                            <span class="term-user">me@dnsah:</span> System ready. Awaiting command... <span class="cursor" style="background:#94a3b8; height:1em;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vision" class="reveal delay-100 section-header" style="margin-bottom:0;">
+            <div class="badge font-mono">The Motivation</div>
+            <h2 class="section-title">Platform Vision</h2>
+            <div class="section-desc">
+                <p style="margin-bottom: 24px;"><strong>Quatidian AI</strong> serves as my-[DN's] entity and platform to launch and share custom-built AI agents and automation products. As a student and builder, this is my dedicated space to showcase agentic knowledge and real-world applications.</p>
+                
+                <div class="vision-box glass">
+                    <h3 style="font-size: 1.25rem; font-weight:700; margin-bottom:12px;">The Future State</h3>
+                    <p style="font-style: italic;">"To evolve 'Quatidian AI Agents Platform' into a thriving community platform where agent builders can showcase their creations, share workflows, and discover intelligent systems."</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="agents" class="reveal delay-200">
+            <div class="agents-header section-header">
+                <h2 class="agents-title"><span class="slash">/</span> Our Agents</h2>
+                <p class="section-desc" style="text-align:left; max-width:650px;">
+                    Discover the agents we've built. Orchestrated intelligence designed to solve specific, complex workflows.
+                </p>
+            </div>
+
+            <div class="grid">
+                <div class="tilt-wrapper col-span-2">
+                    <div class="tilt-card flagship-wrap">
+                        <div class="flagship-card">
+                            <div class="glow-blob"></div>
+                            <div>
+                                <div class="flagship-top">
+                                    <div class="flagship-badge">First Initiative</div>
+                                    <div class="flagship-icon">N.</div>
+                                </div>
+                                <h3 class="flagship-title">Agent NewsRoom</h3>
+                                <p class="flagship-desc">
+                                    The first project realizing the Quatidian vision. "The Agent NewsRoom" It is a "Human-in-the-Loop" autonomous system that synthesizes high-signal tech news from global and domestic RSS feeds using Generative AI for real-time editorial distribution through email. 
+                                </p>
+                            </div>
+                            <a href="https://agentnewsroom.netlify.app/" class="flagship-btn">
+                                <span>Go check this out</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tilt-wrapper">
+                    <div class="tilt-card genesis-card glass">
+                        <div class="spinner"></div>
+                        <h3 style="font-size: 1.25rem; font-weight:700; margin-bottom:8px;">System Genesis</h3>
+                        <p style="font-size: 0.875rem; color:var(--text-muted);">New agents are currently in the orchestration phase. Check back later.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <section id="about" class="founder-sec reveal delay-300">
+            <div class="founder-text">
+                <h2 class="agents-title" style="margin-bottom: 8px;"><span class="slash">/</span> The Builder</h2>
+                <p class="section-desc" style="text-align:left; max-width: 100%;">
+                    I'm Durganand Sah, a college student and developer passionate about AI orchestration. I build products that amplify human potential, turning complex autonomous workflows into accessible tools.
+                </p>
+                
+                <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 16px;">
+                    <div class="social-row" style="margin-top: 0;">
+                        <a href="https://github.com/DURGANAND-07" target="_blank" class="social-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/durganand-sah-491b50253/" target="_blank" class="social-btn" style="color:var(--accent-blue);">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/durganand.419/?hl=en" target="_blank" class="social-btn" style="color:#e11d48;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                    
+                    <a href="https://durganandsah.netlify.app/" class="btn-portfolio" style="margin-top: 0;">
+                        Visit My Portfolio
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="tilt-wrapper profile-wrap">
+                <div class="tilt-card profile-card glass">
+                    <div class="profile-banner">
+                      <div class="profile-img">
+                            <img src="Profile_photo.jpg" alt="Durganand Sah">
+                        </div>
+                    </div>
+                    <div class="profile-body">
+                        <div>
+                            <h3 class="profile-name">
+                                Durganand Sah
+                                <svg class="verify-icon" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M8.603 3.799A4.49 4.49 0 0112 2.25c1.357 0 2.573.6 3.397 1.549a4.49 4.49 0 013.498 1.307 4.491 4.491 0 011.307 3.497A4.49 4.49 0 0121.75 12a4.49 4.49 0 01-1.549 3.397 4.491 4.491 0 01-1.307 3.497 4.491 4.491 0 01-3.497 1.307A4.49 4.49 0 0112 21.75a4.49 4.49 0 01-3.397-1.549 4.49 4.49 0 01-3.498-1.306 4.491 4.491 0 01-1.307-3.498A4.49 4.49 0 012.25 12c0-1.357.6-2.573 1.549-3.397a4.49 4.49 0 011.307-3.497 4.49 4.49 0 013.497-1.307zm7.007 6.387a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z" clip-rule="evenodd" /></svg>
+                            </h3>
+                            <p class="profile-headline">Building @ Quatidian AI Agents Platform | AI Automation | Agentic AI | Building products that can amplify human potential</p>
+                        </div>
+                        <div class="profile-loc">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Bhopal, Madhya Pradesh, India
+                        </div>
+                        <div class="profile-conn">
+                            <div class="conn-avatars">
+                                <div></div><div></div>
+                            </div>
+                            500+ connections
+                        </div>
+                        
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                           <a href="https://www.linkedin.com/in/durganand-sah-491b50253/" target="_blank" rel="noopener noreferrer" class="btn-connect" style="text-decoration: none;">
+                              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg>
+                                Connect
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div class="logo-wrap" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                        <div class="logo-box" style="width: 40px; height: 40px;">
+                              <img src="cropped_circle_image.png" alt="Quatidian AI Logo" id="footerLogoImg">
+                        </div>
+    
+                    <div class="logo-text">
+                           <span class="logo-title font-mono" style="font-size: 20px;">Quatidian AI</span>
+                           <span class="logo-subtitle font-mono" style="margin-top: 2px;">Agents</span>
+                        </div>
+                    </div>
+                    <p class="font-mono">
+                        Built by <strong style="color:var(--text-main);">Durganand Sah (DN)</strong>. I'm a developer passionate about AI orchestration, automation, and solving real-world problems with code.
+                    </p>
+                </div>
+                
+                <div class="footer-col" style="flex: 1; align-items: center; text-align: left;">
+                    <h3 style="font-weight: 700; margin-bottom: 8px;">Explore Our Agents</h3>
+                    <ul class="font-mono" style="display: flex; flex-direction: column; gap: 8px; font-size: 14px;">
+                        <li>1.<a href=" https://agentnewsroom.netlify.app/" target="_blank" style="color: var(--accent-blue);">Agent NewsRoom</a></li>
+                        <li>2.<a href="#" target="_blank" style="color: var(--accent-blue);">Launching soon..</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-col-right">
+                    <h3 style="font-weight: 700;">Visit Social Media</h3>
+                    <div class="social-row" style="margin-top: 0;">
+                        <a href="https://www.linkedin.com/in/durganand-sah-491b50253" target="_blank" class="social-btn" style="border:none; width:auto; height:auto; color:var(--text-muted);">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                  <rect width="4" height="12" x="2" y="9"/>
+                                  <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        <a href="https://x.com/QuatidianAI" target="_blank" class="social-btn" style="border:none; width:auto; height:auto; color:var(--text-muted);">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                                <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>
+                            </svg>
+                        </a>
+                        
+                        <a href="https://www.facebook.com/share/1Ch99u5iUQ/" target="_blank" class="social-btn" style="border:none; width:auto; height:auto; color:var(--text-muted);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        
+                        <a href="https://www.instagram.com/quatidian.ai/   " target="_blank" class="social-btn" style="border:none; width:auto; height:auto; color:var(--text-muted);">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom font-mono">
+                <p>© 2026 Quatidian AI. All rights reserved.</p>
+                <p><a href="#" style="color:var(--accent-blue);">Policy & terms</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
